@@ -1,5 +1,6 @@
 # ELEC442 QArm Project: Perception x Control
 
+# README.md file needs to be updated - December 8, 2026
 Vision-guided pick-and-place on the Quanser QArm. Two ways of locating the object are
 compared with two ways of driving the arm to it:
 
